@@ -1,6 +1,6 @@
 import pandas as pd
 import streamlit as st
-import matplotlip.express as px
+import matplotlip.pyplot as plt
 import seaborn as sns
 
 st.title("TechMart Sales Dashboard Walaa Alqassab")          # add your name here
